@@ -11,16 +11,18 @@ label start:
     # 第1章入口使用 GPT 大纲约定的 pilot_ch01
     call pilot_ch01
 
-    call after_ch01
+    # 章节自动挂接：game/chapters/chNN.rpy 里出现 label pilot_chNN 就接上，
+    # 没出现就落到占位收尾。新增章节不用再改本文件。
+    if renpy.has_label("pilot_ch02"):
+        call pilot_ch02
+    else:
+        call after_ch01
 
     return
 
 
-# 试播集当前只做到第1章；后续章节接入示例：
-#
-# label pilot_ch02:
-#     ...
-#     return
+# 试播集当前：第1章已接入，第2章接入位已建（game/chapters/ch02.rpy）。
+# 后续章节同样放 game/chapters/chNN.rpy + label pilot_chNN 即可。
 #
 label after_ch01:
 
