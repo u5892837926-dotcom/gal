@@ -16,13 +16,16 @@
 | 道具 | 报纸拓印（《王都晨报》头版） | `prop newspaper` | `assets/props/prop_ch01_newspaper.png` | ✅ 已落盘（含完整头条、魔导石黑白拓印与内文） |
 | 道具 | 学院教授聘书（仅维克托署名+咖啡渍） | `prop contract` | `assets/props/prop_ch01_contract.png` | ✅ 已落盘（含火漆印、未签署栏、边角咖啡渍） |
 | 场景层 | 书房桌角模糊黑影 | `prop crow_shadow` | `assets/props/prop_ch01_crow_shadow.png` | ✅ 已落盘（精准对齐书房右桌角） |
-| 立绘 | 莉雅 · 怒（拍桌怒骂） | `lia angry` | `assets/characters/lia_angry.png` | ⏳ 待生图配额恢复（~1h，脚本已做安全降级） |
-| 立绘 | 莉雅 · 错愕（绕发梢微红） | `lia shock` | `assets/characters/lia_shock.png` | ⏳ 待生图配额恢复（~1h，脚本已做安全降级） |
-| 立绘 | 莉雅 · 冷笑（嘲讽/看戏） | `lia smirk` | `assets/characters/lia_smirk.png` | ⏳ 待生图配额恢复（~1h，脚本已做安全降级） |
-| 立绘 | 独眼乌鸦（哈比卡清晰登场） | `vega normal` | `assets/characters/vega_normal.png` | ⏳ 待生图配额恢复（~1h，当前降级为暗影层） |
-| 特写 | 镜面映出维克托俊脸 | `cg ch01_mirror` | `assets/cg/cg_ch01_mirror.png` | ⏳ 待生图配额恢复（~1h，与维克托立绘同步出图） |
+| 立绘 | 莉雅 · 怒（拍桌怒骂） | `lia angry` | `assets/characters/lia_angry.png` | ✅ 已落盘（680×1020 RGBA） |
+| 立绘 | 莉雅 · 错愕（绕发梢微红） | `lia shock` | `assets/characters/lia_shock.png` | ✅ 已落盘（680×1020 RGBA） |
+| 立绘 | 莉雅 · 冷笑（嘲讽/看戏） | `lia smirk` | `assets/characters/lia_smirk.png` | ✅ 已落盘（680×1020 RGBA） |
+| 立绘 | 维克托 · 常态 / 腹黑冷笑 | `victor normal` / `victor smirk` | `assets/characters/victor_normal.png` / `victor_smirk.png` | ✅ 已落盘（680×1020 RGBA） |
+| 立绘 | 独眼乌鸦（哈比卡清晰登场） | `vega normal` | `assets/characters/vega_normal.png` | ✅ 已落盘（600×600 RGBA） |
+| CG | 镜面映出维克托俊脸 | `cg ch01_mirror` | `assets/cg/cg_ch01_mirror.png` | ✅ 已落盘（1920×1080） |
+| CG | 莉雅拍桌（银匙弹跳） | `cg ch01_lia_desk` | `assets/cg/cg_ch01_lia_desk.png` | ✅ 已落盘（1920×1080） |
+| CG | 独眼乌鸦书房桌角压轴登场 | `cg ch01_crow_reveal` | `assets/cg/cg_ch01_crow_reveal.png` | ✅ 已落盘（1920×1080，严守无契约红线） |
 
-*(注：另有第 2–5 幕核心资产 `bg_academy_classroom_day.png`、`bg_academy_library_sunset.png`、`gwen_normal.png`、`erica_normal.png` 已提前落盘。)*
+*(注：另有第 2–5 幕核心资产 `bg_academy_classroom_day.png`、`bg_academy_library_sunset.png`、`gwen_normal.png`、`erica_normal.png`、`henny_normal.png` 已提前落盘，Tier 1 全部 6 名核心角色常态立绘已 100% 齐备。)*
 
 ---
 
@@ -40,8 +43,10 @@
    hide prop newspaper with dissolve
    show cg ch01_mirror with dissolve
    ```
-4. **「砰！桌上的小银匙跳了一下。」→ 切书房全景 + 桌角模糊黑影 + 莉雅怒颜**：
+4. **「砰！桌上的小银匙跳了一下。」→ 切莉雅拍桌 CG，再切回书房全景 + 桌角模糊黑影 + 莉雅怒颜**：
    ```renpy
+   show cg ch01_lia_desk with hpunch
+   # 台词过渡后切回书房对话常态
    scene bg cravenna_study_day with dissolve
    show prop crow_shadow at t_desk_shadow
    show lia angry at t_sprite_center with dissolve
@@ -72,9 +77,11 @@
 
 ### 01E｜离场与独眼乌鸦压轴登场
 1. **「砰！」关门**：`hide lia with moveoutright`（同时撤去 BGM）。
-2. **「书桌的一角蹲着一团墨黑……」→ 黑影清晰化**：
+2. **「书桌的一角蹲着一团墨黑……」→ 黑影清晰化 / 切压轴特写 CG**：
    ```renpy
    hide prop crow_shadow with dissolve
    show vega normal at t_crow_reveal
+   # 压轴台词「你好，我是邪神——哈比卡。」切定格 CG
+   show cg ch01_crow_reveal with dissolve
    ```
 3. **「你好，我是邪神——哈比卡。」**：定格停顿后切黑返回主脚本。

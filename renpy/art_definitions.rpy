@@ -48,7 +48,7 @@ image lia normal = _art_pick(
     "assets/characters/lia_normal.png",
     "images/characters/lia_normal.png"
 )
-# 以下 3 项为第 1 章表情差分：待生图配额恢复后落盘同名 PNG 即自动替换，当前安全降级到 lia_normal
+# 第 1 章全套表情差分（已全部落盘实图）
 image lia angry = _art_pick(
     "assets/characters/lia_angry.png",
     "images/characters/lia_angry.png",
@@ -83,11 +83,16 @@ image erica normal = _art_pick(
     "images/characters/erica_normal.png"
 )
 
-# --- 维克托 / 赫妮 / 独眼乌鸦（待配额补齐后自动生效）---
+# --- 维克托 / 赫妮 / 独眼乌鸦（已全部落盘实图）---
 image victor normal = _art_pick(
     "assets/characters/victor_normal.png",
     "images/characters/victor_normal.png",
     fallback=Text("【待补立绘：维克托】", size=36, color="#ffffff")
+)
+image victor smirk = _art_pick(
+    "assets/characters/victor_smirk.png",
+    "images/characters/victor_smirk.png",
+    fallback=_art_pick("assets/characters/victor_normal.png", "images/characters/victor_normal.png")
 )
 image henny normal = _art_pick(
     "assets/characters/henny_normal.png",
@@ -101,7 +106,7 @@ image vega normal = _art_pick(
 )
 
 # =====================================================================
-# 3. 第 1 章道具与特写（1920x1080 RGBA 透明覆盖层）
+# 3. 第 1 章道具与关键剧情 CG（1920x1080）
 # =====================================================================
 image prop newspaper = _art_pick(
     "assets/props/prop_ch01_newspaper.png",
@@ -118,6 +123,16 @@ image prop crow_shadow = _art_pick(
 image cg ch01_mirror = _art_pick(
     "assets/cg/cg_ch01_mirror.png",
     "images/cg/cg_ch01_mirror.png",
+    fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
+)
+image cg ch01_lia_desk = _art_pick(
+    "assets/cg/cg_ch01_lia_desk.png",
+    "images/cg/cg_ch01_lia_desk.png",
+    fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
+)
+image cg ch01_crow_reveal = _art_pick(
+    "assets/cg/cg_ch01_crow_reveal.png",
+    "images/cg/cg_ch01_crow_reveal.png",
     fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
 )
 

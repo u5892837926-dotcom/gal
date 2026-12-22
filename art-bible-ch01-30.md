@@ -164,22 +164,33 @@ Vega (evil god Habika in crow form), a slightly oversized sleek jet-black crow w
 
 存放路径：`D:\AI\Gemini\galgame-evildoer\assets\`（配套 Ren'Py 定义脚本：`renpy\art_definitions.rpy`；第 1 章分镜表：`art-ch01-storyboard.md`）
 
-- **透明底 Ren'Py 角色立绘（`assets/characters/`，680×1020 RGBA PNG）**：
-  - `lia_normal.png`（莉雅·克莱文纳 · 常态）
-  - `gwen_normal.png`（格温·德林 · 银甲骑士常态）
-  - `gwen_silhouette.png`（格温·德林 · 第 1 章结局闪回专用冷蓝记忆剪影）✅ 新增
-  - `erica_normal.png`（艾丽卡·杜·克洛伊 · 学院制服常态）
+- **透明底 Ren'Py 角色立绘（`assets/characters/`，人物 680×1020 RGBA PNG / 维嘉 600×600 RGBA PNG）**：
+  - `victor_normal.png`（维克托·克莱文纳 · 常态）✅ 新增（含原图参考 `victor_normal_raw.jpg`）
+  - `victor_smirk.png`（维克托·克莱文纳 · 腹黑淡笑差分）✅ 新增
+  - `lia_normal.png`（莉雅·克莱文纳 · 常态，含 `lia_normal_raw.jpg`）
+  - `lia_angry.png`（莉雅·克莱文纳 · 怒斥差分）✅ 新增
+  - `lia_shock.png`（莉雅·克莱文纳 · 错愕微红绕发梢差分）✅ 新增
+  - `lia_smirk.png`（莉雅·克莱文纳 · 冷笑嘲讽差分）✅ 新增
+  - `gwen_normal.png`（格温·德林 · 银甲骑士常态，含 `gwen_normal_raw.jpg`）
+  - `gwen_silhouette.png`（格温·德林 · 第 1 章结局闪回专用冷蓝记忆剪影）
+  - `erica_normal.png`（艾丽卡·杜·克洛伊 · 学院制服常态，含 `erica_normal_raw.jpg`）
+  - `henny_normal.png`（赫妮 · 助教常态）✅ 新增（含原图参考 `henny_normal_raw.jpg`）
+  - `vega_normal.png`（维嘉/哈比卡 · 独眼乌鸦常态）✅ 新增（含原图参考 `vega_normal_raw.jpg`）
 - **1920×1080 Ren'Py 场景背景（`assets/backgrounds/`）**：
   - `bg_cravenna_study_day.png`（克莱文纳宅邸·书房 日间）
   - `bg_academy_classroom_day.png`（皇家魔法学院·一班大教室 下午）
   - `bg_academy_library_sunset.png`（皇家魔法学院·大图书馆 黄昏）
-- **第 1 章专属道具与演出覆盖层（`assets/props/`，1920×1080 RGBA PNG）** ✅ 全部新增：
+- **1920×1080 第 1 章关键剧情 CG（`assets/cg/`）** ✅ 全部新增：
+  - `cg_ch01_mirror.png`（01A 镜面认脸特写：古铜桌镜映出维克托 + 手持报纸对比）
+  - `cg_ch01_lia_desk.png`（01A 莉雅拍桌怒斥：银匙自咖啡杯弹起 + 桌面报纸）
+  - `cg_ch01_crow_reveal.png`（01E 独眼乌鸦桌角压轴登场：湛蓝眼焰 + 飘落黑羽，严守无契约红线）
+- **第 1 章专属道具与演出覆盖层（`assets/props/`，1920×1080 RGBA PNG）**：
   - `prop_ch01_newspaper.png`（《王都晨报》头版：完整头条、黑白魔导石拓印与丑闻专栏）
   - `prop_ch01_contract.png`（皇家魔法学院教授聘任契约：仅署名维克托、火漆印、待签署栏、边角咖啡渍）
   - `prop_ch01_crow_shadow.png`（书房右桌角模糊乌鸦黑影叠加层，精准对齐 `bg_cravenna_study_day.png`）
-- **待生图配额恢复后首批补齐（约 1 小时后，已备好完整提示词且 `art_definitions.rpy` 已预留自动热替换位）**：
-  - 第 1 章优先队列：`lia_angry.png`（怒）、`lia_shock.png`（错愕绕发梢）、`lia_smirk.png`（冷笑）、`vega_normal.png`（独眼乌鸦）、`cg_ch01_mirror.png`（书房桌镜映出维克托）
-  - Tier 1 补全队列：`victor_normal.png`（维克托）、`henny_normal.png`（赫妮）
+- **下一批排期（第 2–30 章人物表情/服装差分与配角立绘）**：
+  - 第 2–3 章优先：`vega_glow`（独眼蓝焰开挂）、`victor_cold` / `victor_battle`、第 2 章邪神契约 CG
+  - 学院篇优先：`erica_smug` / `erica_pout` / `erica_panic`、`henny_panic` / `henny_tired`、`gwen_blush_angry` / `gwen_shy`、`duke_levi` / `dean`
 
 ---
 
