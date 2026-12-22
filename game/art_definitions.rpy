@@ -39,6 +39,20 @@ image bg academy_library_sunset = _art_pick(
 # 01D 格温结局闪回底色（冷灰黑金属雾气）
 image bg flashback_battle = Solid("#0d1320")
 
+# 第2章：克莱文纳庄园后院演武场（Gpt 第2章剧本用，缺图先落暗底，补同名 PNG 即生效）
+image bg cravenna_courtyard_day = _art_pick(
+    "assets/backgrounds/bg_cravenna_courtyard_day.png",
+    "images/bg/bg_cravenna_courtyard_day.png",
+    fallback=Solid("#141824")
+)
+
+# 第2章：系统面板底板（无字，面板文字由剧本演出；缺图为空层不影响文字显示）
+image ui system_panel = _art_pick(
+    "assets/ui/ui_system_panel.png",
+    "images/ui/ui_system_panel.png",
+    fallback=Null()
+)
+
 # =====================================================================
 # 2. 角色立绘（680x1020 RGBA，透明底）
 # =====================================================================

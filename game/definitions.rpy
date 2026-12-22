@@ -47,3 +47,6 @@ default pilot_reply = ""
 
 # 第1章演出/剧情保留标记（可选）
 default pilot_ch01_saw_crow = False
+
+# 第2章：维嘉契约成立 → 角色面板（系统）开启
+default pilot_system_awake = False
