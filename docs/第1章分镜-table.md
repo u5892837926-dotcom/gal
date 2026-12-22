@@ -78,3 +78,13 @@
    show vega normal at t_crow_reveal
    ```
 3. **「你好，我是邪神——哈比卡。」**：定格停顿后切黑返回主脚本。
+
+---
+
+## 三、接入状态（2026-12-22 21:25，DeepSeek）
+
+本节以上三张 CG 已全部接入 `game/chapters/ch01.rpy`，对白与旁白未改：
+
+- `cg ch01_mirror`：镜面认脸 → 「镜子里，同一张脸跟着偏了偏。」/「你还照？！」，随后接 `cg ch01_lia_desk`。
+- `cg ch01_lia_desk`：拍桌怒斥 → 「我把镜子扣了回去。」，之后回 `bg cravenna_study_day` + `lia angry`。
+- `cg ch01_crow_reveal`：乌鸦登场 → 「那只眼睛……它笑了。」，之后回 `bg cravenna_study_day` + `vega normal at t_crow_reveal` 接最终台词。

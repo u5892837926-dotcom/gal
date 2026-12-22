@@ -7,6 +7,7 @@
 #    bg cravenna_study_day / bg flashback_battle
 #    lia anger|shock|smirk|normal / gwen silhouette / vega normal
 #    prop newspaper / prop contract
+#    cg ch01_mirror / cg ch01_lia_desk / cg ch01_crow_reveal（按 Gemini 分镜接入）
 #    transform t_prop_slap / t_prop_drop / t_sprite_right /
 #              t_flashback_gwen / t_crow_reveal
 #  数值：pilot_reply / pilot_lia_trust / pilot_clue（见 definitions.rpy）
@@ -37,12 +38,15 @@ label pilot_ch01:
     show prop newspaper at t_prop_slap
     "报上那男人眉眼生得极好。就是伸出去的手没人肯接，显得有点尴尬。"
     "我往左偏了偏头。"
+    # 镜面认脸特写（CG）。结束后切拍桌怒斥，再回书房全景。
+    hide prop newspaper with dissolve
+    scene cg ch01_mirror with dissolve
     "镜子里，同一张脸跟着偏了偏。"
     lia "你还照？！"
     "砰！桌上的小银匙跳了一下。"
-    # 书房全景。莉雅黑色短发，手包随身。桌角留一团模糊的黑影。
+    scene cg ch01_lia_desk with dissolve
     "我把镜子扣了回去。"
-    hide prop newspaper with dissolve
+    scene bg cravenna_study_day with dissolve
     show lia angry at t_sprite_right
     "眼前这位黑色短发的姑娘叫莉雅·克莱文纳。"
     "我知道她的名字。我甚至认得这间书房。"
@@ -170,11 +174,14 @@ label pilot_ch01:
     "乌鸦？"
     "我慢慢转过头。"
     "书桌的一角蹲着一团墨黑。比寻常乌鸦大上一圈，只有一只眼睛。"
+    # 乌鸦登场特写（CG）。台词前切回书房全景 + 维嘉立绘。
+    scene cg ch01_crow_reveal with dissolve
     "那只眼睛滴溜溜地转了一圈，停在我脸上。"
     "我往左偏了偏头。"
     "它没跟着偏。"
     "它笑了。"
     pause 0.45
+    scene bg cravenna_study_day with dissolve
     show vega normal at t_crow_reveal
     mystery "你好，我是邪神——哈比卡。"
     return
