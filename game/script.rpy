@@ -3,7 +3,8 @@
 #  《你惹他干嘛？他是邪神走狗啊！》前30章试播集
 # ---------------------------------------------------------------------
 #  第1章：GPT 编剧稿 pilot_ch01.rpy，DeepSeek 接入美术/工程（game/chapters/ch01.rpy）
-#  第2–30章：待逐章接入；暂由 after_ch01 的占位收尾
+#  第2章起：game/chapters/chNN.rpy 里出现 label pilot_chNN 就自动接上，
+#  没出现就到此为止。新增章节不用再改本文件。
 # =====================================================================
 
 label start:
@@ -11,19 +12,15 @@ label start:
     # 第1章入口使用 GPT 大纲约定的 pilot_ch01
     call pilot_ch01
 
-    # 章节自动挂接：game/chapters/chNN.rpy 里出现 label pilot_chNN 就接上，
-    # 没出现就落到占位收尾。新增章节不用再改本文件。
-    if renpy.has_label("pilot_ch02"):
-        call pilot_ch02
-    else:
-        call after_ch01
+    # 章节自动挂接：从第 2 章起按顺序找 pilot_chNN，找到就 call，找不到就收尾
+    $ _chapter_next = 2
+    while renpy.has_label("pilot_ch%02d" % _chapter_next):
+        call expression "pilot_ch%02d" % _chapter_next
+        $ _chapter_next += 1
 
     return
 
 
-# 试播集当前：第1章已接入，第2章接入位已建（game/chapters/ch02.rpy）。
-# 后续章节同样放 game/chapters/chNN.rpy + label pilot_chNN 即可。
-#
 label after_ch01:
 
     scene black
