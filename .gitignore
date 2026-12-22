@@ -1,0 +1,10 @@
+﻿# Ren'Py 构建/运行产物
+*.rpyc
+*.rpymc
+game/cache/
+game/saves/
+game/bytecode.rpyb
+log.txt
+errors.txt
+traceback.txt
+.tmp/
