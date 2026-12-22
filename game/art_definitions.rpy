@@ -46,6 +46,13 @@ image bg cravenna_courtyard_day = _art_pick(
     fallback=Solid("#141824")
 )
 
+# 第3章：克莱文纳庄园地下室炼药工坊（Gpt 第3章剧本用，缺图先落暗底，补同名 PNG 即生效）
+image bg cravenna_basement = _art_pick(
+    "assets/backgrounds/bg_cravenna_basement.png",
+    "images/bg/bg_cravenna_basement.png",
+    fallback=Solid("#141824")
+)
+
 # 第2章：系统面板底板（无字，面板文字由剧本演出；缺图为空层不影响文字显示）
 image ui system_panel = _art_pick(
     "assets/ui/ui_system_panel.png",
@@ -103,6 +110,11 @@ image victor normal = _art_pick(
     "images/characters/victor_normal.png",
     fallback=Text("【待补立绘：维克托】", size=36, color="#ffffff")
 )
+image victor smirk = _art_pick(
+    "assets/characters/victor_smirk.png",
+    "images/characters/victor_smirk.png",
+    fallback=_art_pick("assets/characters/victor_normal.png", "images/characters/victor_normal.png")
+)
 image henny normal = _art_pick(
     "assets/characters/henny_normal.png",
     "images/characters/henny_normal.png",
@@ -132,6 +144,16 @@ image prop crow_shadow = _art_pick(
 image cg ch01_mirror = _art_pick(
     "assets/cg/cg_ch01_mirror.png",
     "images/cg/cg_ch01_mirror.png",
+    fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
+)
+image cg ch01_lia_desk = _art_pick(
+    "assets/cg/cg_ch01_lia_desk.png",
+    "images/cg/cg_ch01_lia_desk.png",
+    fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
+)
+image cg ch01_crow_reveal = _art_pick(
+    "assets/cg/cg_ch01_crow_reveal.png",
+    "images/cg/cg_ch01_crow_reveal.png",
     fallback=_art_pick("assets/backgrounds/bg_cravenna_study_day.png", "images/bg/bg_cravenna_study_day.png")
 )
 
